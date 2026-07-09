@@ -2,7 +2,7 @@ import {
   useCallback,
   useEffect,
   useRef,
-  useState
+  useState,
 } from "react";
 
 const GLYPHS = '!@#$%^&*+=<>?/|\\:;.,"~`abcdefghijklmnopqrstuvwxyz0123456789';
