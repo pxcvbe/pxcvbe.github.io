@@ -1,10 +1,8 @@
-import { NavLink } from 'react-router-dom'
-
+import { NavLink } from 'react-router';
 import Logo from '../Logo';
 import Socials from '../Socials';
 import ThemeToggle from '../ThemeToggle';
-
-import navItems from '../NavData/navData';
+import { NAV_LINKS } from '../NavData/navData';
 
 export default function MobileNav() {
   return (
@@ -13,25 +11,22 @@ export default function MobileNav() {
       <Logo mobile />
       
       <div class="m-links">
-
         {/* === NavLinks Sections Based on 'navData.js' === */}
-        {navItems.map((item) => (
+        {NAV_LINKS.map(({ to, mobileText, end }) => (
           <NavLink
-            key={item.to}
-            to={item.to}
+            key={to}
+            to={to}
+            end={end}
           >
-            {item.label}
+            {mobileText}
           </NavLink>
         ))}
 
         {/* Social Links */}
-        <span class="m-socials">
-           <Socials mobile />
-        </span>
+        <Socials className="m-socials" />
 
         {/* Theme Toggle*/}
         <ThemeToggle />
-        
         </div>
     </div>
   );
