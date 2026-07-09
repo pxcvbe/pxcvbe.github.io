@@ -36,7 +36,9 @@ export default function DesktopNav() {
         {/* Social Links */}
         <div className="cell cell-socials">
           <span className="cell-heading">Socials</span>
-          <Socials />
+          <span class="icons">
+            <Socials />
+          </span>
         </div>
 
         {/* Theme Toggle */}
