@@ -2,7 +2,7 @@ import DecodeLink from '../DecodeLink';
 import Logo from '../Logo';
 import Socials from '../Socials';
 import ThemeToggle from '../ThemeToggle';
-import { NAV_LINKS } from '../NavData/navData';
+import { NAV_LINKS } from '../NavData';
 
 export default function DesktopNav() {
   return (

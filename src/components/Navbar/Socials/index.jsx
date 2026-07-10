@@ -1,7 +1,7 @@
 import GitHubIcon from "./IconSocials/GitHub"
 import LinkedInIcon from "./IconSocials/LinkedIn"
 import EmailIcon from "./IconSocials/Email"
-import { SOCIAL_LINKS } from "../NavData/navData";
+import { SOCIAL_LINKS } from "../NavData";
 
 const ICONS = {
   github: GitHubIcon,
