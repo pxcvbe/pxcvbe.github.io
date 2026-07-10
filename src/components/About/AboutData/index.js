@@ -11,7 +11,7 @@ export const aboutData = {
         {
           type: "text",
           value: `Perjalanan saya berawal dari ketertarikan pada teknologi komputer sejak usia remaja,
-                  ketika pertama kali saya bereksperimen membuat`
+                  ketika pertama kali saya bereksperimen membuat `
         },
         {
           type: "strong",

@@ -476,6 +476,10 @@ section li b {
     padding: 56px 52px;
 }
 
+.about-article p {
+    text-align: justify;
+}
+
 .about-title {
     font-size: 3.2rem;
     font-weight: 700;
@@ -509,7 +513,7 @@ section li b {
     margin-bottom: 20px;
     color: var(--text-primary);
     font-size: 0.97rem;
-    text-align: left;
+    text-align: justify;
 }
 
 .about-section a {
