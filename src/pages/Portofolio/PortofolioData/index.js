@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Ivan Kurniawan",
-  photo: "public/images/profile/profile.jpg",
+  photo: "/images/profile/profile.jpg",
   email: "ivankurniawan20020604@gmail.com",
   location: "Kota Bekasi, Indonesia",
   phone: "+62 898-7047-258",
@@ -123,34 +123,34 @@ export const SKILLS = [
 ];
 
 export const CV_DOCS = [
-  { label: "Download CV [ID]", href: "public/data/cv-docs/CV_ATS_IvanK_ID.pdf" },
-  { label: "Download CV [EN]", href: "public/data/cv-docs/CV_ATS_IvanK_English.pdf" },
+  { label: "Download CV [ID]", href: "/data/cv-docs/CV_ATS_IvanK_ID.pdf" },
+  { label: "Download CV [EN]", href: "/data/cv-docs/CV_ATS_IvanK_English.pdf" },
 ];
 
 export const CERTIFICATES = [
   {
     organization: "BBPVP - BEKASI",
     title: "JUNIOR WEB DEVELOPER - 2025",
-    href: "public/data/certificate-docs/279 SERTIFIKAT IVAN KURNIAWAN-7-11.pdf",
+    href: "/data/certificate-docs/279 SERTIFIKAT IVAN KURNIAWAN-7-11.pdf",
   },
   {
     organization: "MUDA MUDI FEST 1.0",
     title: "VOLUNTEER CERTIFICATE - 2023",
-    href: "public/data/certificate-docs/sertifikat_mudamudifest.pdf",
+    href: "/data/certificate-docs/sertifikat_mudamudifest.pdf",
   },
   {
     organization: "INSTITUT SHANTI BHUANA",
     title: "ARTIFICIAL INTELLIGENCE UNTUK MENUNJANG PEKERJAAN - 2023",
-    href: "public/data/certificate-docs/Sertifikat_KuliahUmum_IvanKurniawan.pdf",
+    href: "/data/certificate-docs/Sertifikat_KuliahUmum_IvanKurniawan.pdf",
   },
   {
     organization: "BADAN KEBIJAKAN PEMBANGUNAN KESEHATAN KEMENKES RI",
     title: "PROOF OF INTERNSHIP DOCS - 2023",
-    href: "public/data/certificate-docs/SuratKeteranganMagang.pdf",
+    href: "/data/certificate-docs/SuratKeteranganMagang.pdf",
   },
   {
     organization: "SOLOLEARN",
     title: "C++ TUTORIAL COURSE - 2018",
-    href: "public/data/certificate-docs/C++_Learn.jpg",
+    href: "/data/certificate-docs/C++_Learn.jpg",
   }
 ];
