@@ -742,6 +742,16 @@ footer {
     letter-spacing: 0.08em;
 }
 
+footer a {
+    text-decoration: none;
+    color: var(--fg);
+}
+
+.footer-tech {
+    font-weight: 600;
+    font-style: italic;
+}
+
 /* 7. Reduced motion — flatten animations/transitions to ~0ms */
 @media (prefers-reduced-motion: reduce) {
     .cell-link .caret { animation: none; }
