@@ -6,19 +6,19 @@ import { NAV_LINKS } from '../NavData';
 
 export default function MobileNav() {
   return (
-    <div class="mobile-nav">
+    <div className="mobile-nav">
       {/* Logo on mobile */}
       <Logo mobile />
       
-      <div class="m-links">
+      <div className="m-links">
         {/* === NavLinks Sections Based on 'navData.js' === */}
-        {NAV_LINKS.map(({ to, mobileText, end }) => (
+        {NAV_LINKS.map(({ to, text, end }) => (
           <NavLink
             key={to}
             to={to}
             end={end}
           >
-            {mobileText}
+            {text}
           </NavLink>
         ))}
 
